@@ -10,7 +10,7 @@ Họ tên: Vũ Đức Anh Tuấn - MSV: 12425055
 ## Cách chạy
 
 ```bash
-# Phần 1: Bài tập áp dụng (1 -> 8)
+# Phần 1:
 dotnet run --project Buoi04_Cay/B1
 dotnet run --project Buoi04_Cay/B2
 dotnet run --project Buoi04_Cay/B3
@@ -20,7 +20,7 @@ dotnet run --project Buoi04_Cay/B6
 dotnet run --project Buoi04_Cay/B7
 dotnet run --project Buoi04_Cay/B8
 
-# Phần 2: Bài tập cuối sách (3 -> 8)
+# Phần 2:
 dotnet run --project Buoi04_Cay/B3CuoiSach
 dotnet run --project Buoi04_Cay/B4CuoiSach
 dotnet run --project Buoi04_Cay/B5CuoiSach
