@@ -1,0 +1,17 @@
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\bin\Debug\net11.0\B2.exe
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\bin\Debug\net11.0\B2.deps.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\bin\Debug\net11.0\B2.runtimeconfig.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\bin\Debug\net11.0\B2.runtimeconfig.dev.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\bin\Debug\net11.0\B2.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\bin\Debug\net11.0\B2.pdb
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.AssemblyInfoInputs.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.AssemblyInfo.cs
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.csproj.CoreCompileInputs.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.sourcelink.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\refint\B2.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.pdb
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.genruntimeconfig.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\ref\B2.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B2\obj\Debug\net11.0\B2.csproj.Up2Date

@@ -1,0 +1,17 @@
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\bin\Debug\net11.0\B11.exe
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\bin\Debug\net11.0\B11.deps.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\bin\Debug\net11.0\B11.runtimeconfig.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\bin\Debug\net11.0\B11.runtimeconfig.dev.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\bin\Debug\net11.0\B11.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\bin\Debug\net11.0\B11.pdb
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.AssemblyInfoInputs.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.AssemblyInfo.cs
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.csproj.CoreCompileInputs.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.sourcelink.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\refint\B11.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.pdb
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.genruntimeconfig.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\ref\B11.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi02_DanhSach\B11\obj\Debug\net11.0\B11.csproj.Up2Date

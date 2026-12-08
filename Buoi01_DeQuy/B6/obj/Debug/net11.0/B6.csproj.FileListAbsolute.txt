@@ -1,0 +1,17 @@
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\bin\Debug\net11.0\B6.exe
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\bin\Debug\net11.0\B6.deps.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\bin\Debug\net11.0\B6.runtimeconfig.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\bin\Debug\net11.0\B6.runtimeconfig.dev.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\bin\Debug\net11.0\B6.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\bin\Debug\net11.0\B6.pdb
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.AssemblyInfoInputs.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.AssemblyInfo.cs
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.csproj.CoreCompileInputs.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.sourcelink.json
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\refint\B6.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.pdb
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.genruntimeconfig.cache
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\ref\B6.dll
+C:\Nam 2\Thực hành cấu trúc dữ liệu và giải thuật\12425055_DSA\Buoi01_DeQuy\B6\obj\Debug\net11.0\B6.csproj.Up2Date
