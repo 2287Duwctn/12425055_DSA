@@ -1,4 +1,4 @@
-# Buổi 05 – Thuật toán Sắp xếp (Sorting)
+# Buổi 05 – Thuật toán Sắp xếp
 
 Họ tên: Vũ Đức Anh Tuấn - MSV: 12425055
 
